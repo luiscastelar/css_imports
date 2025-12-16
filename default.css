@@ -1,0 +1,4 @@
+@import url(reset.css) screen;
+@import url(base.css) screen and (max-width:1000px);
+@import url(base_ancha.css) screen and (min-width:1001px);
+@import url(rojo.css) screen;

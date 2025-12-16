@@ -1,0 +1,11 @@
+:root {
+  --fondo: lightblue;
+  --resaltadoFondo: yellow;
+  --resaltadoColor: green;
+}
+
+h1 {
+  text-decoration: underline;
+  font-size: larger;
+  color: var(--resaltadoColor);
+}

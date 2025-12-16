@@ -1,0 +1,14 @@
+:root {
+  --fondo: lightblue;
+  --resaltadoFondo: darkblue;
+  --resaltadoColor: white;
+}
+
+* { 
+  border: 1px solid;
+}
+
+h1 {
+  background-color: var(--resaltadoFondo);
+  color: var(--resaltadoColor);
+}
